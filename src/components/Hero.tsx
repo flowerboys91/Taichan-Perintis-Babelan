@@ -216,12 +216,12 @@ export function Hero() {
 
               <div className="lg:col-span-6">
                 <div className="relative overflow-hidden rounded-2xl border-2 border-[#111111]/15 bg-[#111111] shadow-xl">
-                  <div className="relative aspect-[16/9] w-full">
+                  <div className="relative aspect-[4/3] w-full sm:aspect-[16/10]">
                     <Image
                       src={SITE_CONFIG.images.atmosphere}
-                      alt="Suasana malam lapak Sate Taichan Perintis dengan asap panggangan arang dan kipas bambu"
+                      alt="Suasana area duduk malam hari kedai Sate Taichan Perintis dengan lampu gantung hangat dan meja kayu"
                       fill
-                      className="object-cover"
+                      className="object-cover object-[50%_62%]"
                       sizes="(max-width: 1024px) 100vw, 50vw"
                     />
                   </div>

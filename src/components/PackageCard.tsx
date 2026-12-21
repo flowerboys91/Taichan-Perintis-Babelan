@@ -19,14 +19,24 @@ export function PackageCard({ pkg }: PackageCardProps) {
           className="object-cover transition-transform duration-500 group-hover:scale-105"
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#1B1B1B] via-[#1B1B1B]/20 to-transparent" />
-        <span className="absolute left-3.5 top-3.5 rounded-full border border-brand-amber/40 bg-[#111111]/90 px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-brand-amber">
-          {pkg.tag}
-        </span>
+        {!pkg.hasPosterText && (
+          <>
+            <div className="absolute inset-0 bg-gradient-to-t from-[#1B1B1B] via-[#1B1B1B]/20 to-transparent" />
+            <span className="absolute left-3.5 top-3.5 rounded-full border border-brand-amber/40 bg-[#111111]/90 px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-brand-amber">
+              {pkg.tag}
+            </span>
+          </>
+        )}
       </div>
 
       <div className="flex flex-1 flex-col justify-between p-5">
         <div>
+          {pkg.hasPosterText && (
+            <span className="mb-2.5 inline-block rounded-full border border-brand-amber/40 bg-[#111111] px-3 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-brand-amber">
+              {pkg.tag}
+            </span>
+          )}
+
           <div className="flex items-start justify-between gap-3">
             <h3 className="font-display text-2xl leading-tight tracking-wide text-white">
               {pkg.name}

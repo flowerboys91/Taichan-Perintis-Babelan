@@ -20,9 +20,9 @@ export const SITE_CONFIG = {
     fullAddress:
       "Danau Marakash, Bahagia, Kecamatan Babelan, Kabupaten Bekasi, Jawa Barat 17610, Indonesia",
     mapsSearchUrl:
-      "https://www.google.com/maps/search/?api=1&query=Danau+Marakash,+Bahagia,+Kecamatan+Babelan,+Kabupaten+Bekasi,+Jawa+Barat+17610",
+      "https://www.google.com/maps/search/?api=1&query=-6.183812029277064,107.01305118501953",
     mapsEmbedUrl:
-      "https://maps.google.com/maps?q=Danau%20Marakash,%20Bahagia,%20Babelan,%20Kabupaten%20Bekasi&t=&z=15&ie=UTF8&iwloc=&output=embed",
+      "https://maps.google.com/maps?q=-6.183812029277064,107.01305118501953&z=17&ie=UTF8&iwloc=&output=embed",
   },
   hours: {
     display: "Setiap Hari, 17:00–23:00 WIB",
@@ -56,6 +56,7 @@ export const SITE_CONFIG = {
     },
   ] satisfies WhatsAppContact[],
   images: {
+    logo: "/images/logo/logo-perintis.jpg",
     hero: "/images/hero/hero-taichan.jpg",
     atmosphere: "/images/atmosphere/night-atmosphere.jpg",
     beverages: "/images/menu/beverages.jpg",

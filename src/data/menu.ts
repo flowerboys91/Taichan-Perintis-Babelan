@@ -9,6 +9,7 @@ export interface SateMenuItem {
   spiceNote: string;
   image: string;
   imageAlt: string;
+  hasPosterText?: boolean;
 }
 
 export type BeverageCategory = "Semua" | "Kopi & Andalan" | "Teh & Susu" | "Segar & Lainnya";
@@ -34,6 +35,7 @@ export interface SpecialPackageItem {
   image: string;
   imageAlt: string;
   highlights: string[];
+  hasPosterText?: boolean;
 }
 
 export const SATE_MENU_NOTE =
@@ -50,9 +52,10 @@ export const SATE_MENU: SateMenuItem[] = [
     spiceNote: "Sambal Taichan + Limau",
     description:
       "Potongan daging paha ayam pilihan yang empuk dan gurih, dimarinasi bawang putih dan jeruk nipis lalu dibakar di atas bara arang hingga harum menggoda.",
-    image: "/images/menu/sate-daging.jpg",
+    image: "/images/menu/sate-taichan-reguler.jpg",
     imageAlt:
-      "Sate Taichan Daging Paha bakar arang disajikan dengan sambal taichan merah dan jeruk limau",
+      "Sate Taichan Perintis Paha 10 tusuk dengan bawang goreng, sambal taichan, garam, dan jeruk limau",
+    hasPosterText: true,
   },
   {
     id: "sate-kulit",
@@ -64,9 +67,10 @@ export const SATE_MENU: SateMenuItem[] = [
     spiceNote: "Gurih Renyah",
     description:
       "Kulit ayam berbumbu gurih yang dibakar garing di luar namun tetap kenyal di dalam, makin nikmat dengan perasan limau segar dan sambal pedas.",
-    image: "/images/menu/sate-kulit.jpg",
+    image: "/images/menu/sate-taichan-reguler.jpg",
     imageAlt:
-      "Sate Taichan Kulit ayam renyah keemasan dengan sambal taichan pedas dan jeruk limau",
+      "Sate Taichan Perintis Kulit 10 tusuk dengan bawang goreng, sambal taichan, garam, dan jeruk limau",
+    hasPosterText: true,
   },
   {
     id: "sate-campur",
@@ -78,9 +82,10 @@ export const SATE_MENU: SateMenuItem[] = [
     spiceNote: "2 Tekstur dalam 1 Porsi",
     description:
       "Kombinasi pas 5 tusuk daging paha empuk dan 5 tusuk kulit renyah dalam satu porsi lengkap dengan taburan bawang goreng.",
-    image: "/images/menu/sate-campur.jpg",
+    image: "/images/menu/sate-taichan-reguler.jpg",
     imageAlt:
-      "Sate Taichan Campur berisi 5 tusuk daging ayam dan 5 tusuk kulit renyah dengan sambal",
+      "Sate Taichan Perintis Campur 10 tusuk dengan bawang goreng, sambal taichan, garam, dan jeruk limau",
+    hasPosterText: true,
   },
   {
     id: "sate-mentai",
@@ -95,6 +100,7 @@ export const SATE_MENU: SateMenuItem[] = [
     image: "/images/menu/sate-mentai.jpg",
     imageAlt:
       "Sate Taichan Mentai dengan saus mentai lembut bakar api, nori, wijen, dan sambal",
+    hasPosterText: true,
   },
   {
     id: "lontong",
@@ -107,6 +113,7 @@ export const SATE_MENU: SateMenuItem[] = [
       "Lontong padat lembut berbalut aroma daun pisang yang pas disantap bareng sate taichan panas dan sambal pedas.",
     image: "/images/menu/lontong.jpg",
     imageAlt: "Lontong daun pisang potongan rapi disajikan di piring gelap",
+    hasPosterText: true,
   },
 ];
 
@@ -245,9 +252,10 @@ export const SPECIAL_PACKAGES: SpecialPackageItem[] = [
     tag: "Paket Andalan",
     description:
       "Paket lengkap favorit pecinta taichan dan kopi susu andalan Coffee Bear dalam satu set praktis.",
-    image: "/images/menu/sate-daging.jpg",
-    imageAlt: "Oishii Kuma Set berisi 1 porsi sate taichan, 1 lontong, dan 1 Coffee Bear",
+    image: "/images/packages/oishii-kuma-set.jpg",
+    imageAlt: "Oishii Kuma Set Original berisi 1 sate taichan 10 tusuk, 1 lontong, dan 1 Coffee Bear",
     highlights: ["1 Porsi Sate Taichan", "1 Lontong", "1 Coffee Bear"],
+    hasPosterText: true,
   },
   {
     id: "oishii-kuma-mentai",
@@ -261,6 +269,7 @@ export const SPECIAL_PACKAGES: SpecialPackageItem[] = [
     image: "/images/packages/oishii-kuma-mentai.jpg",
     imageAlt: "Oishii Kuma Mentai berisi 1 sate mentai, 1 lontong, dan 1 Coffee Bear",
     highlights: ["1 Sate Taichan Mentai", "1 Lontong", "1 Coffee Bear"],
+    hasPosterText: true,
   },
   {
     id: "paket-single",
@@ -271,9 +280,10 @@ export const SPECIAL_PACKAGES: SpecialPackageItem[] = [
     tag: "Pas Untuk Sendiri",
     description:
       "Pilihan simpel untuk makan malam cepat: 10 tusuk sate taichan panas lengkap dengan es teh manis segar.",
-    image: "/images/menu/sate-kulit.jpg",
-    imageAlt: "Paket Single berisi 1 porsi sate taichan dan 1 es teh manis",
+    image: "/images/packages/paket-single.jpg",
+    imageAlt: "Paket Single berisi 1 sate taichan 10 tusuk, 1 lontong, dan 1 es teh manis",
     highlights: ["1 Porsi Sate Taichan", "1 Es Teh Manis"],
+    hasPosterText: true,
   },
   {
     id: "paket-berdua",
@@ -284,9 +294,10 @@ export const SPECIAL_PACKAGES: SpecialPackageItem[] = [
     tag: "Hemat Berpasangan",
     description:
       "Makan malam bareng pasangan atau sahabat jadi lebih puas dan hemat dengan porsi lengkap untuk dua orang.",
-    image: "/images/menu/sate-campur.jpg",
-    imageAlt: "Paket Berdua berisi 2 porsi sate, 2 lontong, dan 2 es teh manis",
+    image: "/images/packages/paket-berdua.jpg",
+    imageAlt: "Paket Berdua berisi 2 sate taichan 10 tusuk, 2 lontong, dan 2 es teh manis",
     highlights: ["2 Porsi Sate Taichan", "2 Lontong", "2 Es Teh Manis"],
+    hasPosterText: true,
   },
   {
     id: "paket-nongkrong",
@@ -297,8 +308,9 @@ export const SPECIAL_PACKAGES: SpecialPackageItem[] = [
     tag: "Rame-Rame",
     description:
       "Dirancang untuk kumpul malam seru bareng geng atau keluarga kecil di Danau Marakash maupun pesan antar.",
-    image: "/images/atmosphere/night-atmosphere.jpg",
-    imageAlt: "Paket Nongkrong untuk 4 orang lengkap sate, lontong, dan es teh manis",
+    image: "/images/packages/paket-nongkrong.jpg",
+    imageAlt: "Paket Nongkrong berisi 4 sate taichan 10 tusuk, 4 lontong, dan 4 es teh manis",
     highlights: ["4 Porsi Sate Taichan", "4 Lontong", "4 Es Teh Manis"],
+    hasPosterText: true,
   },
 ];
